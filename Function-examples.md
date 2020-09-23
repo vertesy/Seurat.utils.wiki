@@ -1,1 +1,1 @@
-Examples of Function in work
+See examples of Function in work in [the documentation issue](https://github.com/vertesy/Seurat.utils/issues/8). 
