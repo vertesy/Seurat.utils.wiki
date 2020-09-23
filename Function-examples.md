@@ -1,1 +1,2 @@
 See examples of Function in work in [the documentation issue](https://github.com/vertesy/Seurat.utils/issues/8). 
+([Why this way](https://github.com/RWTH-EBC/AixLib/wiki/How-to:-Add-images-to-the-Wiki))
