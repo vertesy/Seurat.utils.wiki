@@ -4,11 +4,12 @@ Welcome to the Seurat.utils wiki!
 
 
 
-## Function relationships
- > (of connected functions)
 
- ```mermaid
- flowchart LR 
+## Function relationships
+> (of connected functions)
+
+```mermaid
+flowchart LR 
 
   whitelist.subset.ls.Seurat(whitelist.subset.ls.Seurat) --> getMetadataColumn(getMetadataColumn)
   umapHiLightSel(umapHiLightSel) --> getCellIDs.from.meta(getCellIDs.from.meta)
@@ -42,8 +43,6 @@ Welcome to the Seurat.utils wiki!
   multiFeatureHeatmap.A4(multiFeatureHeatmap.A4) --> check.genes(check.genes)
   match_best_identity(match_best_identity) --> replace_by_most_frequent_categories(replace_by_most_frequent_categories)
   match_best_identity(match_best_identity) --> clUMAP(clUMAP)
-  jPairwiseJaccardIndexList(jPairwiseJaccardIndexList) --> jJaccardIndexVec(jJaccardIndexVec)
-  jPairwiseJaccardIndex(jPairwiseJaccardIndex) --> jJaccardIndexBinary(jJaccardIndexBinary)
   getClusterNames(getClusterNames) --> GetClusteringRuns(GetClusteringRuns)
   get.clustercomposition(get.clustercomposition) --> clUMAP(clUMAP)
   qUMAP(qUMAP) --> check.genes(check.genes)
@@ -84,8 +83,14 @@ Welcome to the Seurat.utils wiki!
   AutoLabelTop.logFC(AutoLabelTop.logFC) --> GetTopMarkersDF(GetTopMarkersDF)
   AutoLabel.KnownMarkers(AutoLabel.KnownMarkers) --> GetTopMarkersDF(GetTopMarkersDF)
   Add.DE.combined.score(Add.DE.combined.score) --> SmallestNonAboveX(SmallestNonAboveX)
+
+subgraph Jaccard toolkit
+  jPairwiseJaccardIndexList(jPairwiseJaccardIndexList) --> jJaccardIndexVec(jJaccardIndexVec)
+  jPairwiseJaccardIndex(jPairwiseJaccardIndex) --> jJaccardIndexBinary(jJaccardIndexBinary)
+end
+
 subgraph Gene Update
-ConvertDropSeqfolders(ConvertDropSeqfolders) --> UpdateGenesSeurat(UpdateGenesSeurat)
+  ConvertDropSeqfolders(ConvertDropSeqfolders) --> UpdateGenesSeurat(UpdateGenesSeurat)
   Convert10Xfolders.old(Convert10Xfolders.old) --> UpdateGenesSeurat(UpdateGenesSeurat)
   UpdateGenesSeurat(UpdateGenesSeurat) --> RenameGenesSeurat(RenameGenesSeurat)
   UpdateGenesSeurat(UpdateGenesSeurat) --> HGNC.EnforceUnique(HGNC.EnforceUnique)
@@ -93,5 +98,5 @@ ConvertDropSeqfolders(ConvertDropSeqfolders) --> UpdateGenesSeurat(UpdateGenesSe
   Convert10Xfolders(Convert10Xfolders) --> UpdateGenesSeurat(UpdateGenesSeurat)
 
 end
- ```
- *created by `convert_igraph_to_mermaid()`*
+```
+*created by `convert_igraph_to_mermaid()`*
