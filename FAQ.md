@@ -12,6 +12,6 @@
    ```
    Replace `username/repository` with the GitHub path to the package, and `commitID` with the actual commit ID you found.
 
-4. **Go Back One by One or a few:** If the package still doesn't work, try installing from the previous commit by going back through the commit history one by one until you find a version that installs successfully.
+4. **Go Back One by a few commits:** If the package still doesn't work, try installing from the previous commit by going back through the commit history one by one until you find a version that installs successfully.
 
 This method allows you to bypass temporary issues in the latest package version by leveraging stable states from the package's history. Remember, using older versions might miss out on newer features or bug fixes, so consider this a temporary solution until the installation issues with the latest version are resolved.
