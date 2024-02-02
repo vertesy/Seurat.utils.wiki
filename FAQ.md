@@ -1,5 +1,4 @@
-1. ### Q: What to do if (the latest version of the) package fails to install?
-
+### 1. Q: What to do if (the latest version of the) package fails to install?
 
 **A:** Install the package from a earlier states, referring to a specific commit. Previous versions might not have the same issues as the latest. Here's how to proceed:
 
